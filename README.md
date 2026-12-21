@@ -7,7 +7,7 @@ My name is Mariia Bagaeva.
 7+ years in information security. Now building skills in web application security.
 
 ## About me
-- 🛡️ 8+ years in information security: CERT/SOC Analyst -> SIEM Developer -> CERT Lead -> Senior Security Systems Engineer.
+- 🛡️ 7+ years in information security: CERT/SOC Analyst -> SIEM Developer -> CERT Lead -> Senior Security Systems Engineer.
 - 👥 Led a team of five analysts in CERT/SOC development: Agile Scrum, mentoring, process documentation.
 - 🔍 Hands-on experience in Python, detection engineering and vulnerability management.
 - 🎯 Moving into application security: security analysis of web applications and web pentesting.
